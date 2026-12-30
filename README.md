@@ -9,6 +9,9 @@ Full-stack Pull Request security scanner, risk scorer, and AI remediation assist
 [![Express](https://img.shields.io/badge/Express-4.21-0d9488?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4.1-0284c7?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Gemini AI](https://img.shields.io/badge/Google%20Gemini-AI%20Patches-4f46e5?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-16a34a?style=for-the-badge&logo=render&logoColor=white)](https://diffguard-liz0.onrender.com)
+
+**Live Demo:** [https://diffguard-liz0.onrender.com](https://diffguard-liz0.onrender.com)
 
 </div>
 
@@ -138,5 +141,7 @@ npm start
 ---
 
 ## Deployment
+
+**Live Demo:** [https://diffguard-liz0.onrender.com](https://diffguard-liz0.onrender.com)
 
 Includes a [render.yaml](render.yaml) Blueprint configured for Render (`npm install --include=dev && npm run build` and `npm start` serving the Vite build via Express). Set `GEMINI_API_KEY` (and optionally `GITHUB_TOKEN` / `GITHUB_WEBHOOK_SECRET`) in your Render service environment variables.
